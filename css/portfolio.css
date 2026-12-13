@@ -1,0 +1,73 @@
+/* Hero */
+.portfolio-hero {
+  background: linear-gradient(to bottom right, #5b5bd6 10%, #1e1e3b);
+  color: #fff;
+  text-align: center;
+  padding: 4em 2em;
+}
+
+.portfolio-hero h1 {
+  font-size: 2.8em;
+  margin-bottom: 0.4em;
+}
+
+.portfolio-hero p {
+  font-size: 1.1em;
+  opacity: 0.85;
+}
+
+/* Projects Grid */
+.portfolio-content {
+  max-width: 75em;
+  margin: 3em auto 5em;
+  padding: 0 2em;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2em;
+}
+
+/* Project Card */
+.project-card {
+  background: #fff;
+  border-radius: 0.75em;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Card body */
+.project-card__body {
+  padding: 1.75em;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Title */
+.project-card__title {
+  font-size: 1.25em;
+  font-weight: 700;
+  color: #1e1e3b;
+  margin-bottom: 0.75em;
+}
+
+/* Description */
+.project-card__description {
+  font-size: 0.9em;
+  color: #444;
+  line-height: 1.7;
+  flex: 1;
+  margin-bottom: 1.25em;
+}
+
+/* View Project button */
+.project-card__btn {
+  display: inline-block;
+  margin-top: 1.25em;
+  padding: 0.6em 1.4em;
+  background: #6366f1;
+  color: #fff;
+  font-size: 0.875em;
+  font-weight: 600;
+  border-radius: 0.5em;
+  text-decoration: none;
+  align-self: flex-start;
+}

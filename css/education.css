@@ -1,0 +1,104 @@
+/* Hero */
+.edu-hero {
+  background: linear-gradient(to bottom right, #5b5bd6 10%, #1e1e3b);
+  color: #fff;
+  text-align: center;
+  padding: 4em 2em;
+}
+
+.edu-hero h1 {
+  font-size: 2.8em;
+  margin-bottom: 0.4em;
+}
+
+.edu-hero p {
+  font-size: 1.1em;
+  opacity: 0.85;
+}
+
+/* Main Content */
+.edu-content {
+  max-width: 75%;
+  margin: 3em auto;
+  padding: 0 2em;
+}
+
+/* Section headings */
+.edu-content h2 {
+  font-size: 1.6em;
+  color: #6366f1;
+  margin-bottom: 1em;
+  padding-bottom: 0.4em;
+  border-bottom: 2px solid #e8e8f5;
+}
+
+/* Institution card */
+.institution {
+  background: #fff;
+  border-radius: 0.625em;
+  padding: 2em;
+  margin-bottom: 2.5em;
+}
+
+.institution-header {
+  margin-bottom: 1.5em;
+}
+
+.institution-header h3 {
+  font-size: 1.3em;
+  color: #1e1e3b;
+  margin-bottom: 0.2em;
+}
+
+.institution-header .degree {
+  color: #6366f1;
+  font-weight: 600;
+  font-size: 1em;
+}
+
+.institution-header .years {
+  color: #888;
+  font-size: 0.9em;
+  margin-top: 0.2em;
+}
+
+.edu-content h2.mt {
+  margin-top: 1.5em;
+}
+
+/* Module list */
+.module-list {
+  padding-left: 1.5em;
+  margin-top: 0.75em;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4em;
+}
+
+.module-list li {
+  font-size: 0.95em;
+  color: #1e1e3b;
+}
+
+/* A-Level / GCSE list */
+.qual-list {
+  list-style: none;
+  margin-top: 1em;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6em;
+}
+
+.qual-list li {
+  background: #f0f0fb;
+  border-left: 3px solid #6366f1;
+  border-radius: 0.4em;
+  padding: 0.5em 0.9em;
+  font-size: 0.9em;
+}
+
+.grade {
+  font-weight: 700;
+  color: #6366f1;
+  margin-right: 0.4em;
+}

@@ -1,0 +1,47 @@
+/* Blog Hero */
+.blog-hero {
+  padding: 3em 1em;
+}
+
+.blog-hero h1 {
+  font-size: 2em;
+}
+
+.blog-hero p {
+  font-size: 0.95em;
+}
+
+/* Blog Container */
+.blog-container {
+  max-width: 100%;
+  margin: 2em auto;
+  padding: 0 1em;
+  gap: 1.5em;
+}
+
+/* Blog Post Card */
+.blog-post {
+  padding: 1.25em;
+}
+
+/* Title */
+.blog-post__title {
+  font-size: 1.15em;
+}
+
+/* Post Body */
+.blog-post__body {
+  font-size: 0.9em;
+}
+
+/* Add Post Link */
+.add-post-link {
+  align-self: stretch;
+  text-align: center;
+  font-size: 0.9em;
+}
+
+/* Nav */
+nav {
+  font-size: 0.65em;
+}

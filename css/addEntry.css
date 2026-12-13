@@ -1,0 +1,99 @@
+.add-entry-hero {
+  background: linear-gradient(to bottom right, #5b5bd6 10%, #1e1e3b);
+  color: #ffffff;
+  text-align: center;
+  padding: 5em 2em;
+}
+
+.add-entry-hero h1 {
+  font-size: 3em;
+  margin-bottom: 0.5em;
+}
+
+.add-entry-hero p {
+  font-size: 1.1em;
+}
+
+.add-entry-main {
+  max-width: 50em;
+  margin: 4em auto;
+  padding: 0 2em;
+}
+
+.entry-form {
+  background: #ffffff;
+  border-radius: 0.75em;
+  padding: 2.5em 2em;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5em;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4em;
+}
+
+.form-group label {
+  font-size: 0.8em;
+  font-weight: 600;
+  color: #6366f1;
+}
+
+.form-group input.input-error,
+.form-group textarea.input-error {
+  border: 2px solid #e53e3e;
+  background-color: #fff5f5;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 0.75em 1em;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5em;
+  font-size: 0.95em;
+  color: #1e1e3b;
+  background-color: #f9f9f9;
+}
+
+.form-group textarea {
+  line-height: 1.2em;
+}
+
+.entry-form__actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 1em;
+  margin-top: 0.5em;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.65em 2em;
+  border-radius: 2em;
+  font-size: 0.95em;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  border: none;
+}
+
+.btn--primary {
+  background-color: #6366f1;
+  color: #ffffff;
+}
+
+.btn--secondary {
+  background: transparent;
+  color: #5b5bd6;
+  border: 2px solid #5b5bd6;
+}
+
+.btn--preview {
+  background: transparent;
+  color: #5b5bd6;
+  border: 2px solid #5b5bd6;
+}

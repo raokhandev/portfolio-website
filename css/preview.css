@@ -1,0 +1,50 @@
+/* Action bar */
+.preview-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Preview label above the draft card */
+.preview-badge {
+  align-self: flex-start;
+  background: #f0f0ff;
+  color: #5b5bd6;
+  font-size: 0.75em;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.3em 0.9em;
+  border-radius: 2em;
+  border: 1.5px solid #5b5bd6;
+  margin-bottom: -1em;
+}
+
+/* Draft post card highlighted with a left border */
+.blog-post--preview {
+  border-left: 4px solid #5b5bd6;
+}
+
+/* Shared button base — mirrors addEntry.css .btn */
+.btn {
+  display: inline-block;
+  padding: 0.65em 2em;
+  border-radius: 2em;
+  font-size: 0.95em;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  text-decoration: none;
+  border: none;
+}
+
+.btn--primary {
+  background-color: #6366f1;
+  color: #ffffff;
+}
+
+.btn--secondary {
+  background: transparent;
+  color: #5b5bd6;
+  border: 2px solid #5b5bd6;
+}

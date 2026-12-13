@@ -1,0 +1,110 @@
+/* Mobile Stylesheet */
+nav {
+  font-size: 0.65em;
+}
+.hero {
+  height: 60vh;
+}
+
+.hero h1 {
+  font-size: 2em;
+}
+
+.hero p {
+  padding: 0 1em;
+}
+#about-me {
+  flex-direction: column;
+  padding: 1.5em;
+}
+
+.about-me-text {
+  width: 100%;
+}
+
+/* Skills & Education Row */
+.skills-education-row {
+  flex-direction: column;
+  padding: 1.5em;
+  gap: 1.5em;
+}
+
+.skills-achievements-section,
+.education-section {
+  width: 100%;
+  padding: 1.25em;
+}
+
+.skills-achievements-section h2,
+.education-section h2 {
+  font-size: 1.4em;
+}
+
+.skills-achievements-container {
+  flex-direction: column;
+  gap: 1.25em;
+}
+
+.skills h3,
+.achievements h3,
+.education-container h3 {
+  font-size: 1em;
+}
+
+.skills ul,
+.achievements ul,
+.education-container ul {
+  font-size: 0.9em;
+  line-height: 1.7;
+}
+
+.education-container {
+  margin-bottom: 1.25em;
+}
+
+.testimonials {
+  grid-template-columns: 1fr;
+  grid-template-areas:
+    "Babrul"
+    "RaoKhan"
+    "NaeemKhan"
+    "FaisalHussain"
+    "AliShafi";
+  padding: 1em;
+  margin-bottom: 3em;
+}
+
+.testimonials__title {
+  font-size: 1.5em;
+  margin: 3em auto 0;
+}
+
+.card__lead {
+  font-size: 1.2em;
+}
+
+/* Contact Section */
+#contact {
+  padding: 3em 1.5em;
+}
+
+.contact__title {
+  font-size: 1.5em;
+  margin-bottom: 1.25em;
+}
+
+.contact__inner {
+  flex-direction: column;
+  gap: 1.5em;
+}
+
+.contact__info,
+.contact__form {
+  width: 100%;
+  padding: 1.25em;
+}
+
+.form__submit {
+  align-self: stretch;
+  text-align: center;
+}

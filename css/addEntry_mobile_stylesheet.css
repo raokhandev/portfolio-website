@@ -1,0 +1,47 @@
+/* Mobile Stylesheet */
+
+/* Decreasing Size of Navigation Text */
+nav {
+  font-size: 0.65em;
+}
+
+.add-entry-hero {
+  padding: 3em 1em;
+}
+
+.add-entry-hero h1 {
+  font-size: 2em;
+}
+
+.add-entry-hero p {
+  font-size: 1em;
+  padding: 0 0.5em;
+}
+
+.add-entry-main {
+  max-width: 100%;
+  margin: 2em auto;
+  padding: 0 1em;
+}
+
+.entry-form {
+  padding: 1.5em 1em;
+  gap: 1.25em;
+}
+
+.form-group input,
+.form-group textarea {
+  font-size: 1em;
+}
+
+.entry-form__actions {
+  align-items: stretch;
+  gap: 0.75em;
+}
+
+.btn {
+  width: 100%;
+  text-align: center;
+  padding: 0.75em 1em;
+  font-size: 1em;
+}
